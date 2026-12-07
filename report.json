@@ -1,26 +1,26 @@
 {
-  "date": "2026-11-30",
-  "summary": "Portfolio up +5.6% (₹1,04,332 vs ₹98,792 invested). Leaders: Kalyan Jewellers, Indian Hotels. Laggards: Tata Motors, Suzlon.",
+  "date": "2026-12-07",
+  "summary": "Portfolio up +4.9% (₹1,03,668 vs ₹98,792 invested). Leaders: Kalyan Jewellers, Indian Hotels. Laggards: Tata Motors, Suzlon.",
   "topGainers": [
     {
       "name": "Kalyan Jewellers",
-      "change": 55.4
+      "change": 62.1
     },
     {
       "name": "Indian Hotels",
-      "change": 36.7
+      "change": 38.7
     },
     {
       "name": "ICICI Bank",
-      "change": 25.8
+      "change": 23.3
     },
     {
       "name": "Sun Pharma",
-      "change": 17.5
+      "change": 14.3
     },
     {
       "name": "Bharti Airtel",
-      "change": 16.5
+      "change": 11.6
     }
   ],
   "topLosers": [
@@ -30,23 +30,23 @@
     },
     {
       "name": "Suzlon",
-      "change": -31.3
+      "change": -34.7
     },
     {
       "name": "Cochin Shipyard",
-      "change": -26.9
+      "change": -27.2
     },
     {
       "name": "Hindalco",
-      "change": -10.8
+      "change": -10.9
     },
     {
       "name": "BEL",
-      "change": -10.7
+      "change": -8.5
     }
   ],
   "news": [],
   "upcomingEarnings": [],
   "outlook": "Gain concentrated in Kalyan Jewellers, Indian Hotels, ICICI Bank. Mechanical view only — no news/macro overlay. Educational tracking, not investment advice.",
-  "rebalancing": "Review (down ≥15%): Cochin Shipyard -26.9%, Suzlon -31.3%, Tata Motors -41.0% — re-confirm thesis; average-down only if conviction holds, else trim. Let run / trim if overweight (up ≥12%): Kalyan Jewellers +55.4%, Indian Hotels +36.7%, ICICI Bank +25.8%, Sun Pharma +17.5%, Bharti Airtel +16.5%, Cholamandalam +14.3%."
+  "rebalancing": "Review (down ≥15%): Cochin Shipyard -27.2%, Suzlon -34.7%, Tata Motors -41.0% — re-confirm thesis; average-down only if conviction holds, else trim. Let run / trim if overweight (up ≥12%): Kalyan Jewellers +62.1%, Indian Hotels +38.7%, ICICI Bank +23.3%, Sun Pharma +14.3%."
 }
