@@ -1,117 +1,117 @@
 {
-  "lastUpdated": "2026-12-07T15:53:46.869Z",
+  "lastUpdated": "2026-12-08T15:44:38.516Z",
   "prices": {
     "ICICIBANK": {
-      "price": 1652.2,
+      "price": 1666.5,
       "name": "ICICI Bank Limited",
-      "dayHigh": 1668,
-      "dayLow": 1645.1,
-      "prevClose": 1663
+      "dayHigh": 1681.6,
+      "dayLow": 1660.1,
+      "prevClose": 1652.2
     },
     "HDFCBANK": {
-      "price": 869,
+      "price": 870.9,
       "name": "HDFC Bank Limited",
-      "dayHigh": 870.65,
-      "dayLow": 859.5,
-      "prevClose": 862.1
+      "dayHigh": 877.95,
+      "dayLow": 867.05,
+      "prevClose": 869
     },
     "BHARTIARTL": {
-      "price": 2055,
+      "price": 2033.8,
       "name": "Bharti Airtel Limited",
-      "dayHigh": 2055,
-      "dayLow": 2021.5,
-      "prevClose": 2049
+      "dayHigh": 2069.1,
+      "dayLow": 2033.1,
+      "prevClose": 2055
     },
     "LT": {
-      "price": 4150,
+      "price": 4160,
       "name": "Larsen & Toubro Limited",
-      "dayHigh": 4150,
-      "dayLow": 4091.1,
-      "prevClose": 4110.7
+      "dayHigh": 4195,
+      "dayLow": 4135,
+      "prevClose": 4150
     },
     "TATAMOTORS": {
-      "price": 260.65,
+      "price": 262.15,
       "name": "Tata Motors Passenger Vehicles Limited",
-      "dayHigh": 260.75,
-      "dayLow": 256.75,
-      "prevClose": 259
+      "dayHigh": 264.75,
+      "dayLow": 259.9,
+      "prevClose": 260.65
     },
     "BEL": {
-      "price": 420.9,
+      "price": 409.25,
       "name": "Bharat Electronics Limited",
-      "dayHigh": 423.75,
-      "dayLow": 416.6,
-      "prevClose": 420.55
+      "dayHigh": 414.55,
+      "dayLow": 402.2,
+      "prevClose": 420.9
     },
     "INDHOTEL": {
-      "price": 906.9,
+      "price": 904.5,
       "name": "The Indian Hotels Company Limited",
-      "dayHigh": 906.9,
-      "dayLow": 893.3,
-      "prevClose": 905.85
+      "dayHigh": 904.7,
+      "dayLow": 896.35,
+      "prevClose": 906.9
     },
     "HINDALCO": {
-      "price": 925.9,
+      "price": 924.7,
       "name": "Hindalco Industries Limited",
-      "dayHigh": 925.9,
-      "dayLow": 905.3,
-      "prevClose": 907.5
+      "dayHigh": 932.3,
+      "dayLow": 920.4,
+      "prevClose": 925.9
     },
     "SUNPHARMA": {
-      "price": 1915,
+      "price": 1920,
       "name": "Sun Pharmaceutical Industries Limited",
-      "dayHigh": 1915,
-      "dayLow": 1883.7,
-      "prevClose": 1872.4
+      "dayHigh": 1947.8,
+      "dayLow": 1905,
+      "prevClose": 1915
     },
     "COCHINSHIP": {
-      "price": 1135.5,
+      "price": 1143,
       "name": "Cochin Shipyard Limited",
-      "dayHigh": 1136,
-      "dayLow": 1122.2,
-      "prevClose": 1132
+      "dayHigh": 1158.3,
+      "dayLow": 1132.5,
+      "prevClose": 1135.5
     },
     "MAXHEALTH": {
-      "price": 1088.7,
+      "price": 1072.2,
       "name": "Max Healthcare Institute Limited",
-      "dayHigh": 1088.7,
-      "dayLow": 1064.9,
-      "prevClose": 1087.8
+      "dayHigh": 1087.3,
+      "dayLow": 1059,
+      "prevClose": 1088.7
     },
     "CHOLAFIN": {
-      "price": 1716.8,
+      "price": 1759.5,
       "name": "Cholamandalam Investment and Finance Company Limited",
-      "dayHigh": 1754.7,
-      "dayLow": 1700.1,
-      "prevClose": 1732.7
+      "dayHigh": 1781.6,
+      "dayLow": 1717.1,
+      "prevClose": 1716.8
     },
     "KALYANKJIL": {
-      "price": 689,
+      "price": 705.9,
       "name": "Kalyan Jewellers India Limited",
-      "dayHigh": 711.35,
-      "dayLow": 676.75,
-      "prevClose": 677.5
+      "dayHigh": 716,
+      "dayLow": 682.55,
+      "prevClose": 689
     },
     "CDSL": {
-      "price": 1416,
+      "price": 1406.2,
       "name": "Central Depository Services (India) Limited",
-      "dayHigh": 1438,
-      "dayLow": 1407.5,
-      "prevClose": 1434
+      "dayHigh": 1427.3,
+      "dayLow": 1405.1,
+      "prevClose": 1416
     },
     "SUZLON": {
-      "price": 34.85,
+      "price": 34.88,
       "name": "Suzlon Energy Limited",
-      "dayHigh": 35.2,
-      "dayLow": 34.72,
-      "prevClose": 35.2
+      "dayHigh": 35.29,
+      "dayLow": 34.5,
+      "prevClose": 34.85
     },
     "PGEL": {
-      "price": 563.7,
+      "price": 578.5,
       "name": "PG Electroplast Limited",
-      "dayHigh": 569.95,
-      "dayLow": 556.05,
-      "prevClose": 568.4
+      "dayHigh": 584.9,
+      "dayLow": 563.7,
+      "prevClose": 563.7
     }
   }
 }
