@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "summary": "Portfolio up +4.9% (₹1,03,668 vs ₹98,792 invested). Leaders: Kalyan Jewellers, Indian Hotels. Laggards: Tata Motors, Suzlon.",
+  "date": "2026-12-14",
+  "summary": "Portfolio up +5.3% (₹1,04,051 vs ₹98,792 invested). Leaders: Kalyan Jewellers, Indian Hotels. Laggards: Tata Motors, Suzlon.",
   "topGainers": [
     {
       "name": "Kalyan Jewellers",
@@ -8,45 +8,45 @@
     },
     {
       "name": "Indian Hotels",
-      "change": 38.7
+      "change": 40.5
     },
     {
       "name": "ICICI Bank",
-      "change": 23.3
+      "change": 25.3
     },
     {
       "name": "Sun Pharma",
-      "change": 14.3
+      "change": 18.8
     },
     {
-      "name": "Bharti Airtel",
-      "change": 11.6
+      "name": "Cholamandalam",
+      "change": 12.6
     }
   ],
   "topLosers": [
     {
       "name": "Tata Motors",
-      "change": -41
+      "change": -40.5
     },
     {
       "name": "Suzlon",
-      "change": -34.7
+      "change": -36.9
     },
     {
       "name": "Cochin Shipyard",
-      "change": -27.2
+      "change": -28.5
     },
     {
       "name": "Hindalco",
-      "change": -10.9
+      "change": -11
     },
     {
       "name": "BEL",
-      "change": -8.5
+      "change": -7.7
     }
   ],
   "news": [],
   "upcomingEarnings": [],
   "outlook": "Gain concentrated in Kalyan Jewellers, Indian Hotels, ICICI Bank. Mechanical view only — no news/macro overlay. Educational tracking, not investment advice.",
-  "rebalancing": "Review (down ≥15%): Cochin Shipyard -27.2%, Suzlon -34.7%, Tata Motors -41.0% — re-confirm thesis; average-down only if conviction holds, else trim. Let run / trim if overweight (up ≥12%): Kalyan Jewellers +62.1%, Indian Hotels +38.7%, ICICI Bank +23.3%, Sun Pharma +14.3%."
+  "rebalancing": "Review (down ≥15%): Cochin Shipyard -28.5%, Suzlon -36.9%, Tata Motors -40.5% — re-confirm thesis; average-down only if conviction holds, else trim. Let run / trim if overweight (up ≥12%): Kalyan Jewellers +62.1%, Indian Hotels +40.5%, ICICI Bank +25.3%, Sun Pharma +18.8%, Cholamandalam +12.6%."
 }
