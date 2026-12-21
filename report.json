@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-14",
-  "summary": "Portfolio up +5.3% (₹1,04,051 vs ₹98,792 invested). Leaders: Kalyan Jewellers, Indian Hotels. Laggards: Tata Motors, Suzlon.",
+  "date": "2026-12-21",
+  "summary": "Portfolio up +4.4% (₹1,03,156 vs ₹98,792 invested). Leaders: Kalyan Jewellers, Indian Hotels. Laggards: Tata Motors, Suzlon.",
   "topGainers": [
     {
       "name": "Kalyan Jewellers",
-      "change": 62.1
+      "change": 61
     },
     {
       "name": "Indian Hotels",
-      "change": 40.5
-    },
-    {
-      "name": "ICICI Bank",
-      "change": 25.3
+      "change": 37
     },
     {
       "name": "Sun Pharma",
-      "change": 18.8
+      "change": 28.9
     },
     {
-      "name": "Cholamandalam",
-      "change": 12.6
+      "name": "ICICI Bank",
+      "change": 21.2
+    },
+    {
+      "name": "Max Healthcare",
+      "change": 12.9
     }
   ],
   "topLosers": [
     {
       "name": "Tata Motors",
-      "change": -40.5
+      "change": -43.2
     },
     {
       "name": "Suzlon",
-      "change": -36.9
+      "change": -40.1
     },
     {
       "name": "Cochin Shipyard",
-      "change": -28.5
+      "change": -30.2
     },
     {
       "name": "Hindalco",
-      "change": -11
+      "change": -11.5
     },
     {
       "name": "BEL",
-      "change": -7.7
+      "change": -7.4
     }
   ],
   "news": [],
   "upcomingEarnings": [],
-  "outlook": "Gain concentrated in Kalyan Jewellers, Indian Hotels, ICICI Bank. Mechanical view only — no news/macro overlay. Educational tracking, not investment advice.",
-  "rebalancing": "Review (down ≥15%): Cochin Shipyard -28.5%, Suzlon -36.9%, Tata Motors -40.5% — re-confirm thesis; average-down only if conviction holds, else trim. Let run / trim if overweight (up ≥12%): Kalyan Jewellers +62.1%, Indian Hotels +40.5%, ICICI Bank +25.3%, Sun Pharma +18.8%, Cholamandalam +12.6%."
+  "outlook": "Gain concentrated in Kalyan Jewellers, Indian Hotels, Sun Pharma. Mechanical view only — no news/macro overlay. Educational tracking, not investment advice.",
+  "rebalancing": "Review (down ≥15%): Cochin Shipyard -30.2%, Suzlon -40.1%, Tata Motors -43.2% — re-confirm thesis; average-down only if conviction holds, else trim. Let run / trim if overweight (up ≥12%): Kalyan Jewellers +61.0%, Indian Hotels +37.0%, Sun Pharma +28.9%, ICICI Bank +21.2%, Max Healthcare +12.9%."
 }
