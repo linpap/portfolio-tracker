@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-21",
-  "summary": "Portfolio up +4.4% (₹1,03,156 vs ₹98,792 invested). Leaders: Kalyan Jewellers, Indian Hotels. Laggards: Tata Motors, Suzlon.",
+  "date": "2026-12-28",
+  "summary": "Portfolio up +4.3% (₹1,03,046 vs ₹98,792 invested). Leaders: Kalyan Jewellers, Indian Hotels. Laggards: Tata Motors, Suzlon.",
   "topGainers": [
     {
       "name": "Kalyan Jewellers",
-      "change": 61
+      "change": 68
     },
     {
       "name": "Indian Hotels",
-      "change": 37
+      "change": 37.7
     },
     {
       "name": "Sun Pharma",
-      "change": 28.9
+      "change": 28.2
     },
     {
       "name": "ICICI Bank",
-      "change": 21.2
+      "change": 22.8
     },
     {
       "name": "Max Healthcare",
-      "change": 12.9
+      "change": 11.3
     }
   ],
   "topLosers": [
     {
       "name": "Tata Motors",
-      "change": -43.2
+      "change": -43.5
     },
     {
       "name": "Suzlon",
-      "change": -40.1
+      "change": -39.6
     },
     {
       "name": "Cochin Shipyard",
-      "change": -30.2
+      "change": -31.7
     },
     {
       "name": "Hindalco",
-      "change": -11.5
+      "change": -11.6
     },
     {
       "name": "BEL",
-      "change": -7.4
+      "change": -10
     }
   ],
   "news": [],
   "upcomingEarnings": [],
   "outlook": "Gain concentrated in Kalyan Jewellers, Indian Hotels, Sun Pharma. Mechanical view only — no news/macro overlay. Educational tracking, not investment advice.",
-  "rebalancing": "Review (down ≥15%): Cochin Shipyard -30.2%, Suzlon -40.1%, Tata Motors -43.2% — re-confirm thesis; average-down only if conviction holds, else trim. Let run / trim if overweight (up ≥12%): Kalyan Jewellers +61.0%, Indian Hotels +37.0%, Sun Pharma +28.9%, ICICI Bank +21.2%, Max Healthcare +12.9%."
+  "rebalancing": "Review (down ≥15%): Cochin Shipyard -31.7%, Suzlon -39.6%, Tata Motors -43.5% — re-confirm thesis; average-down only if conviction holds, else trim. Let run / trim if overweight (up ≥12%): Kalyan Jewellers +68.0%, Indian Hotels +37.7%, Sun Pharma +28.2%, ICICI Bank +22.8%."
 }
